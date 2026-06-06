@@ -5,8 +5,8 @@ name: "dsv4pro_mxfp4_ISL8K_OSL1K_ctx6dep4_gen1dep8_batch256_eplb384_mtp0"
 # concurrency: 2253
 
 model:
-  path: "/lustre/fsw/portfolios/coreai/projects/coreai_comparch_inferencex/users/rihuo/deepseek-ai_DeepSeek-V4-Pro"
-  container: "/lustre/fsw/portfolios/coreai/projects/coreai_comparch_inferencex/users/rihuo/dynamo-trtllm-arm64-staging-feat-dsv4.sqsh"
+  path: "/scratch/models/DeepSeek-V4-Pro"
+  container: "/data/home/rihuo/dynamo-trtllm-arm64-staging-feat-dsv4.sqsh"
   precision: "fp4"
 
 extra_mount:
